@@ -1,0 +1,5 @@
+
+ The epoch is 10, average recall: 1.0000, average precision: 0.6170,average F1: 0.7632, average accuracy: 0.6949, average AUC: 0.9718
+ The epoch is 20, average recall: 0.9310, average precision: 0.9310,average F1: 0.9310, average accuracy: 0.9322, average AUC: 0.9853
+ The epoch is 30, average recall: 0.9310, average precision: 0.9818,average F1: 0.9558, average accuracy: 0.9576, average AUC: 0.9911
+ The epoch is 40, average recall: 0.9138, average precision: 0.9636,average F1: 0.9381, average accuracy: 0.9407, average AUC: 0.9925

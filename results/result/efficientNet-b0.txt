@@ -1,0 +1,120 @@
+
+Train set: Average loss: 0.0766, Accuracy: 307/425 (72%)
+
+
+Train set: Average loss: 0.0605, Accuracy: 336/425 (79%)
+
+
+Train set: Average loss: 0.0464, Accuracy: 368/425 (87%)
+
+
+Train set: Average loss: 0.0436, Accuracy: 363/425 (85%)
+
+
+Train set: Average loss: 0.0418, Accuracy: 369/425 (87%)
+
+
+Train set: Average loss: 0.0316, Accuracy: 380/425 (89%)
+
+
+Train set: Average loss: 0.0275, Accuracy: 388/425 (91%)
+
+
+Train set: Average loss: 0.0239, Accuracy: 399/425 (94%)
+
+
+Train set: Average loss: 0.0268, Accuracy: 393/425 (92%)
+
+
+Train set: Average loss: 0.0243, Accuracy: 396/425 (93%)
+
+
+Train set: Average loss: 0.0228, Accuracy: 399/425 (94%)
+
+
+Train set: Average loss: 0.0235, Accuracy: 397/425 (93%)
+
+
+Train set: Average loss: 0.0169, Accuracy: 406/425 (96%)
+
+
+Train set: Average loss: 0.0153, Accuracy: 408/425 (96%)
+
+
+Train set: Average loss: 0.0145, Accuracy: 401/425 (94%)
+
+
+Train set: Average loss: 0.0173, Accuracy: 409/425 (96%)
+
+
+Train set: Average loss: 0.0122, Accuracy: 413/425 (97%)
+
+
+Train set: Average loss: 0.0098, Accuracy: 416/425 (98%)
+
+
+Train set: Average loss: 0.0139, Accuracy: 409/425 (96%)
+
+
+Train set: Average loss: 0.0070, Accuracy: 419/425 (99%)
+
+
+Train set: Average loss: 0.0157, Accuracy: 409/425 (96%)
+
+
+Train set: Average loss: 0.0130, Accuracy: 407/425 (96%)
+
+
+Train set: Average loss: 0.0098, Accuracy: 414/425 (97%)
+
+
+Train set: Average loss: 0.0104, Accuracy: 418/425 (98%)
+
+
+Train set: Average loss: 0.0107, Accuracy: 414/425 (97%)
+
+
+Train set: Average loss: 0.0051, Accuracy: 420/425 (99%)
+
+
+Train set: Average loss: 0.0047, Accuracy: 420/425 (99%)
+
+
+Train set: Average loss: 0.0067, Accuracy: 417/425 (98%)
+
+
+Train set: Average loss: 0.0065, Accuracy: 417/425 (98%)
+
+
+Train set: Average loss: 0.0125, Accuracy: 406/425 (96%)
+
+
+Train set: Average loss: 0.0049, Accuracy: 421/425 (99%)
+
+
+Train set: Average loss: 0.0052, Accuracy: 419/425 (99%)
+
+
+Train set: Average loss: 0.0132, Accuracy: 417/425 (98%)
+
+
+Train set: Average loss: 0.0045, Accuracy: 423/425 (100%)
+
+
+Train set: Average loss: 0.0132, Accuracy: 411/425 (97%)
+
+
+Train set: Average loss: 0.0064, Accuracy: 418/425 (98%)
+
+
+Train set: Average loss: 0.0037, Accuracy: 424/425 (100%)
+
+
+Train set: Average loss: 0.0084, Accuracy: 416/425 (98%)
+
+
+Train set: Average loss: 0.0062, Accuracy: 422/425 (99%)
+
+
+Train set: Average loss: 0.0069, Accuracy: 420/425 (99%)
+
