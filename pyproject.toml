@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "covid-ct"
+version = "0.1.0"
+description = "Research-only validation utilities for patient-safe CT classification experiments"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+license = { file = "LICENSE" }
+dependencies = ["numpy>=1.26,<3", "scikit-learn>=1.4,<2"]
+
+[project.scripts]
+covid-ct = "covid_ct.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8,<9", "ruff>=0.11,<1"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/covid_ct"]
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+exclude = ["code.py"] # preserved, unsupported legacy training script
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

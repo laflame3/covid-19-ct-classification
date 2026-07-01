@@ -1,0 +1,4 @@
+image_id,patient_id,study_id,label,split,sha256,source
+syn-001,patient-001,study-001,1,train,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,synthetic
+syn-002,patient-002,study-002,0,validation,bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb,synthetic
+syn-003,patient-003,study-003,1,test,cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc,synthetic

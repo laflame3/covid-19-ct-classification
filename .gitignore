@@ -47,6 +47,10 @@ Thumbs.db
 # data/
 # result/
 
+# uv
+.venv/
+artifacts/
+
 # Logs
 *.log
 
