@@ -1,6 +1,6 @@
 # COVID-19 CT Classification — Reproducibility Scaffold
 
-This repository is being converted from a legacy student experiment into a safety-first, reproducible research scaffold. It currently validates dataset manifests, patient/hash split isolation, fixed label semantics (`COVID = 1`), deterministic runtime setup, and binary metrics.
+This repository is being converted from a legacy student experiment into a safety-first, reproducible research scaffold. It validates dataset manifests, patient/hash split isolation, fixed label semantics (`COVID = 1`), deterministic runtime setup, and binary metrics. A tiny logistic-regression workflow proves the train/checkpoint/evaluate plumbing on generated tabular data only.
 
 > **Research-only. Not a medical device. Do not use this software for diagnosis, triage, treatment, or clinical decisions.**
 
@@ -17,8 +17,11 @@ uv python install 3.11
 uv sync --locked --group dev
 uv run ruff check .
 uv run pytest -q
-uv run covid-ct tests/fixtures/synthetic_manifest.csv
+uv run covid-ct validate-manifest tests/fixtures/synthetic_manifest.csv
+uv run covid-ct synthetic-smoke --output artifacts/synthetic-smoke
 ```
+
+The smoke command reads `configs/synthetic_smoke.json`, generates deterministic **non-medical** features, trains on CPU, writes a portable numeric `.npz` checkpoint, and writes `synthetic_metrics.json`. Its sensitivity, specificity, ROC-AUC, and PR-AUC only test software behavior; they are not medical performance evidence.
 
 The manifest schema is an exact CSV header:
 

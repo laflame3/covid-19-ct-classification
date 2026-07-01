@@ -1,0 +1,7 @@
+{
+  "seed": 2026,
+  "n_samples": 240,
+  "n_features": 8,
+  "test_fraction": 0.25,
+  "max_iter": 300
+}
